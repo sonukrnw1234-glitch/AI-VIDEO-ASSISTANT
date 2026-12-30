@@ -37,3 +37,4 @@ tqdm
 # Export
 reportlab
 fpdf2
+deno

@@ -78,7 +78,7 @@ def load_vector_store() -> Chroma:
     return vector_store
 
 
-def get_retriever(vector_store: Chroma, k: int = 4):
+def get_retriever(vector_store: Chroma, k: int = 8):
 
     return vector_store.as_retriever(
         search_type="similarity",

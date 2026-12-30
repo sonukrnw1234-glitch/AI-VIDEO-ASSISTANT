@@ -51,7 +51,7 @@ def run_pipeline(
     questions = extract_questions(transcript)
 
     # Step 6: Build RAG chain
-    rag_chain = build_rag_chain(transcript)
+    rag_chain = build_rag_chain(transcript, summary)
 
     return {
         "title": title,

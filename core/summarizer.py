@@ -50,10 +50,28 @@ def summarize(transcript: str) -> str:
 
     map_prompt = ChatPromptTemplate.from_messages([
         (
-            "system",
-            "Summarize this portion of a meeting transcript concisely. "
-            "Preserve important facts, decisions and action items."
-        ),
+    "system",
+    """
+    You are an expert story and video analyst.
+
+    Analyze this portion of the transcript.
+
+    Preserve:
+    1. Important events.
+    2. Character names and relationships.
+    3. Character actions and motivations.
+    4. Main conflicts and problems.
+    5. Important conversations.
+    6. Emotional changes.
+    7. Important lessons or messages.
+    8. Events that contribute to the conclusion.
+
+    Do not invent information.
+
+    Focus on understanding the meaning of the content,
+    not just shortening it.
+    """
+),
         ("human", "{text}")
     ])
 

@@ -1,6 +1,6 @@
 
 # Audio / Video
-yt-dlp
+yt-dlp[default]
 pydub
 ffmpeg-python
 

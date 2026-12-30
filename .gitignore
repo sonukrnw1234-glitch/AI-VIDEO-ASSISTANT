@@ -1,0 +1,115 @@
+# =========================
+# Environment Variables
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# =========================
+# Virtual Environments
+# =========================
+env/
+venv/
+.venv/
+ENV/
+
+# =========================
+# Jupyter Notebook
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# IDE and Editors
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# macOS
+# =========================
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# =========================
+# Windows
+# =========================
+Thumbs.db
+Desktop.ini
+
+# =========================
+# Audio / Video Downloads
+# =========================
+downloads/
+*.mp3
+*.mp4
+*.wav
+*.m4a
+*.webm
+*.ogg
+*.flac
+
+# =========================
+# Generated Audio Chunks
+# =========================
+*_chunk_*.wav
+*_sv_*.wav
+*_converted.wav
+
+# =========================
+# Whisper Models
+# =========================
+*.pt
+
+# =========================
+# ChromaDB / Vector Database
+# =========================
+vector_db/
+chroma_db/
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+
+# =========================
+# Testing / Coverage
+# =========================
+.pytest_cache/
+.coverage
+htmlcov/
+
+# =========================
+# Temporary Files
+# =========================
+*.tmp
+*.temp
+temp/
+tmp/
+
+# =========================
+# Streamlit
+# =========================
+.streamlit/secrets.toml
+
+# =========================
+# Build Files
+# =========================
+build/
+dist/
+*.egg-info/

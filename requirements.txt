@@ -1,0 +1,38 @@
+
+# Audio / Video
+yt-dlp
+pydub
+ffmpeg-python
+
+# Speech to Text
+openai-whisper
+torch
+torchaudio
+
+# LangChain
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-groq
+
+# RAG and Vector Database
+langchain-chroma
+chromadb
+sentence-transformers
+huggingface-hub
+
+# Streamlit
+streamlit
+streamlit-extras
+watchdog
+
+# Utilities
+python-dotenv
+numpy
+requests
+tqdm
+
+# Export
+reportlab
+fpdf2
